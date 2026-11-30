@@ -14,6 +14,7 @@ The study combines data preprocessing, exploratory data analysis, statistical hy
 - Statistically test relationships between selected job characteristics.
 - Predict whether a job posting explicitly mentions prior experience requirements.
 - Identify clusters of job postings based on their skill requirements.
+- Explore the demand for skills beyond a job's primary domain and identify groups of jobs with similar skill profiles.
 
 ## Dataset
 
@@ -36,9 +37,9 @@ Important attributes include job title, company, location, job description, post
 
 ### 2. Stratified Sampling
 
-The initial filtered dataset contained approximately **3,833 job postings**. Since the dataset was large for the planned analysis, stratified sampling was applied to obtain a manageable sample of **181 job postings**.
+The initial filtered dataset contained 3,833 job postings. To make the principal statistical analysis manageable while maintaining representation across selected industries, a curated sample of 181 job postings was selected.
 
-Sampling was performed across industries to maintain industry representation while selecting the final dataset for EDA, hypothesis testing, and machine learning experiments.
+The 181-posting sample was used for EDA, hypothesis testing and classification. The larger dataset of 3,833 postings was retained separately for skill-based clustering.
 
 ### 3. Feature Engineering
 
